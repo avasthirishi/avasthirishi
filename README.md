@@ -1,9 +1,9 @@
 # Hi 👋, I'm Rishikesh Awasthi  
 
-🌱 MERN Stack Developer | Cybersecurity Enthusiast | B.Tech (IT, 2021–2025)  
+.NET Developer | MERN Stack Developer | Cybersecurity Enthusiast | B.Tech (IT, 2021–2025)  
 
-🔭 **Currently working on:**  
-- 🚀 Building scalable MERN stack applications.
+ **Currently working on:**  
+- NIELIT HQ, Kidwai Nagar
 
 ---
 
